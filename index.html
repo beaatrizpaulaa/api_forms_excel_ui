@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback - Bike Shop Cup</title>
+    <style>
+        :root {
+            --verde-copa: #009739;
+            --amarelo-copa: #FFDF00;
+            --azul-copa: #012169;
+            --branco: #ffffff;
+            --cinza-fundo: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--cinza-fundo);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: var(--branco);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-top: 10px solid var(--verde-copa);
+        }
+
+        .header-banner {
+            background: var(--azul-copa);
+            color: var(--amarelo-copa);
+            padding: 40px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .header-banner h1 { margin: 0; font-size: 24px; text-transform: uppercase; }
+
+        .app-preview {
+            display: flex;
+            gap: 10px;
+            padding: 20px;
+            justify-content: center;
+            background: #eee;
+        }
+
+        .app-screenshot {
+            width: 150px;
+            height: 250px;
+            background: #ccc; /* Substituir por <img src="seu-app-1.png"> */
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            font-size: 12px;
+            border: 2px solid var(--azul-copa);
+        }
+
+        .form-wrapper {
+            padding: 20px;
+            position: relative;
+        }
+
+        /* Estilização para o Iframe do Google Forms */
+        iframe {
+            width: 100%;
+            height: 1200px;
+            border: none;
+        }
+
+        .footer-action {
+            background: var(--amarelo-copa);
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            color: var(--azul-copa);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-banner">
+        <h1>🏆 Bike Shop Cup 2026</h1>
+        <p>Sua opinião vale o título!</p>
+    </div>
+
+    <div class="app-preview">
+        <div class="app-screenshot">Screenshot do Catálogo de Bikes</div>
+        <div class="app-screenshot">Screenshot do Carrinho de Compras</div>
+        <div class="app-screenshot">Screenshot do Perfil do Ciclista</div>
+    </div>
+
+    <div class="form-wrapper">
+        <iframe 
+            src="https://docs.google.com/forms/d/e/1FAIpQLSeZ7rvuM5hBkZS2cfgP7ZA0t6plMiB1abSeRujvsLugpHlfng/viewform?embedded=true&entry.898513581=exemplo_nome&entry.756492827=0&entry.99457219=exemplo_experiencia+&entry.1612355510=Sim,+com+certeza" 
+            frameborder="0" 
+            marginheight="0" 
+            marginwidth="0">
+            Carregando…
+        </iframe>
+    </div>
+
+    <div class="footer-action">
+        Rumo ao Hexa na Mobilidade Sustentável! 🚲🇧🇷
+    </div>
+</div>
+
+</body>
+</html>
